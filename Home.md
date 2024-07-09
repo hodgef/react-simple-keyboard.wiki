@@ -1,4 +1,4 @@
-## Resources
+## Docs
 <img src="https://github.com/hodgef/react-simple-keyboard/assets/25509135/4f131630-3ab6-4dad-8e39-de47bed12bbe" align="right" width="150" />
 
 * [Getting Started](https://franciscohodge.com/projects/react-simple-keyboard/getting-started/)
